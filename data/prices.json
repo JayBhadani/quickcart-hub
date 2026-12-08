@@ -1,0 +1,696 @@
+{
+  "generated_at": "2026-12-08T17:48:39+00:00",
+  "mode": "fixture",
+  "demo_data": true,
+  "platforms": [
+    {
+      "slug": "blinkit",
+      "name": "Blinkit",
+      "color": "#F8CB46"
+    },
+    {
+      "slug": "zepto",
+      "name": "Zepto",
+      "color": "#5B1E8C"
+    },
+    {
+      "slug": "instamart",
+      "name": "Swiggy Instamart",
+      "color": "#FC8019"
+    }
+  ],
+  "products": [
+    {
+      "slug": "amul-taaza-toned-milk-500ml",
+      "name": "Amul Taaza Toned Milk",
+      "brand": "Amul",
+      "quantity": "500 ml",
+      "category": "Dairy & Bread",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Amul Taaza Toned Fresh Milk",
+          "quantity": "500 ml",
+          "price_paise": 3400,
+          "mrp_paise": 3400,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Amul+Taaza+Toned+Fresh+Milk",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.938
+        },
+        {
+          "platform": "instamart",
+          "title": "Amul Taaza Toned Milk Pouch",
+          "quantity": "500 ml",
+          "price_paise": 3300,
+          "mrp_paise": 3400,
+          "in_stock": true,
+          "eta_minutes": 12,
+          "source_url": "https://www.swiggy.com/instamart/search?query=Amul+Taaza+Toned+Milk+Pouch",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.938
+        },
+        {
+          "platform": "zepto",
+          "title": "Amul Taaza Homogenised Toned Milk",
+          "quantity": "500 ml",
+          "price_paise": 3200,
+          "mrp_paise": 3400,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Amul+Taaza+Homogenised+Toned+Milk",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.774
+        }
+      ]
+    },
+    {
+      "slug": "tata-salt-1kg",
+      "name": "Tata Salt Iodised",
+      "brand": "Tata",
+      "quantity": "1 kg",
+      "category": "Staples",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Tata Salt Vacuum Evaporated Iodised Salt",
+          "quantity": "1 kg",
+          "price_paise": 2800,
+          "mrp_paise": 3000,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Tata+Salt+Vacuum+Evaporated+Iodised+Salt",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.585
+        },
+        {
+          "platform": "instamart",
+          "title": "Tata Salt",
+          "quantity": "1 kg",
+          "price_paise": 2700,
+          "mrp_paise": 3000,
+          "in_stock": true,
+          "eta_minutes": 12,
+          "source_url": "https://www.swiggy.com/instamart/search?query=Tata+Salt",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.641
+        },
+        {
+          "platform": "zepto",
+          "title": "Tata Salt Iodized",
+          "quantity": "1 kg",
+          "price_paise": 2600,
+          "mrp_paise": 3000,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Tata+Salt+Iodized",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.962
+        }
+      ]
+    },
+    {
+      "slug": "aashirvaad-atta-5kg",
+      "name": "Aashirvaad Shudh Chakki Atta",
+      "brand": "Aashirvaad",
+      "quantity": "5 kg",
+      "category": "Staples",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Aashirvaad Shudh Chakki Whole Wheat Atta",
+          "quantity": "5 kg",
+          "price_paise": 26500,
+          "mrp_paise": 31000,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Aashirvaad+Shudh+Chakki+Whole+Wheat+Atta",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.679
+        },
+        {
+          "platform": "instamart",
+          "title": "Aashirvaad Shudh Chakki Atta",
+          "quantity": "5 kg",
+          "price_paise": 26200,
+          "mrp_paise": 31000,
+          "in_stock": false,
+          "eta_minutes": 12,
+          "source_url": "https://www.swiggy.com/instamart/search?query=Aashirvaad+Shudh+Chakki+Atta",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.951
+        },
+        {
+          "platform": "zepto",
+          "title": "Aashirvaad Atta - Shudh Chakki",
+          "quantity": "5 kg",
+          "price_paise": 25900,
+          "mrp_paise": 31000,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Aashirvaad+Atta+-+Shudh+Chakki",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.933
+        }
+      ]
+    },
+    {
+      "slug": "fortune-sunflower-oil-1l",
+      "name": "Fortune Sunlite Refined Sunflower Oil",
+      "brand": "Fortune",
+      "quantity": "1 l",
+      "category": "Staples",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Fortune Sunlite Refined Sunflower Oil (Pouch)",
+          "quantity": "1 l",
+          "price_paise": 14500,
+          "mrp_paise": 17500,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Fortune+Sunlite+Refined+Sunflower+Oil+%28Pouch%29",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.952
+        },
+        {
+          "platform": "instamart",
+          "title": "Fortune Sunlite Refined Sunflower Oil",
+          "quantity": "1 ltr",
+          "price_paise": 14700,
+          "mrp_paise": 17500,
+          "in_stock": true,
+          "eta_minutes": 12,
+          "source_url": "https://www.swiggy.com/instamart/search?query=Fortune+Sunlite+Refined+Sunflower+Oil",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.971
+        },
+        {
+          "platform": "zepto",
+          "title": "Fortune Sunlite Sunflower Refined Oil",
+          "quantity": "1 Litre",
+          "price_paise": 14900,
+          "mrp_paise": 17500,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Fortune+Sunlite+Sunflower+Refined+Oil",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.912
+        }
+      ]
+    },
+    {
+      "slug": "maggi-masala-noodles-70g",
+      "name": "Maggi 2-Minute Masala Noodles",
+      "brand": "Maggi",
+      "quantity": "70 g",
+      "category": "Snacks & Instant Food",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Maggi 2-Minute Instant Masala Noodles",
+          "quantity": "70 g",
+          "price_paise": 1400,
+          "mrp_paise": 1500,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Maggi+2-Minute+Instant+Masala+Noodles",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.825
+        },
+        {
+          "platform": "instamart",
+          "title": "Maggi 2 Minute Masala Noodles",
+          "quantity": "70 g",
+          "price_paise": 1400,
+          "mrp_paise": null,
+          "in_stock": true,
+          "eta_minutes": 12,
+          "source_url": "https://www.swiggy.com/instamart/search?query=Maggi+2+Minute+Masala+Noodles",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.972
+        },
+        {
+          "platform": "zepto",
+          "title": "Maggi Masala Instant Noodles",
+          "quantity": "70 g",
+          "price_paise": 1500,
+          "mrp_paise": 1500,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Maggi+Masala+Instant+Noodles",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.54
+        }
+      ]
+    },
+    {
+      "slug": "amul-butter-100g",
+      "name": "Amul Pasteurised Butter",
+      "brand": "Amul",
+      "quantity": "100 g",
+      "category": "Dairy & Bread",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Amul Pasteurised Butter",
+          "quantity": "100 g",
+          "price_paise": 5800,
+          "mrp_paise": 6000,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Amul+Pasteurised+Butter",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.971
+        },
+        {
+          "platform": "zepto",
+          "title": "Amul Butter - Pasteurised",
+          "quantity": "100 g",
+          "price_paise": 5600,
+          "mrp_paise": 6000,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Amul+Butter+-+Pasteurised",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.912
+        }
+      ]
+    },
+    {
+      "slug": "britannia-white-bread-400g",
+      "name": "Britannia Healthy Slice White Bread",
+      "brand": "Britannia",
+      "quantity": "400 g",
+      "category": "Dairy & Bread",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Britannia Healthy Slice White Bread",
+          "quantity": "400 g",
+          "price_paise": 4500,
+          "mrp_paise": 5000,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Britannia+Healthy+Slice+White+Bread",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.962
+        },
+        {
+          "platform": "zepto",
+          "title": "Britannia Healthy Slice Bread",
+          "quantity": "400 g",
+          "price_paise": 4700,
+          "mrp_paise": 5000,
+          "in_stock": false,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Britannia+Healthy+Slice+Bread",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.795
+        }
+      ]
+    },
+    {
+      "slug": "parle-g-biscuits-250g",
+      "name": "Parle-G Gold Biscuits",
+      "brand": "Parle",
+      "quantity": "250 g",
+      "category": "Snacks & Instant Food",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Parle-G Gold Glucose Biscuits",
+          "quantity": "250 g",
+          "price_paise": 3000,
+          "mrp_paise": 3000,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Parle-G+Gold+Glucose+Biscuits",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.75
+        },
+        {
+          "platform": "zepto",
+          "title": "Parle G Gold Biscuits",
+          "quantity": "250 g",
+          "price_paise": 2900,
+          "mrp_paise": 3000,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Parle+G+Gold+Biscuits",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.962
+        }
+      ]
+    },
+    {
+      "slug": "tata-tea-premium-500g",
+      "name": "Tata Tea Premium",
+      "brand": "Tata",
+      "quantity": "500 g",
+      "category": "Beverages",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Tata Tea Premium Leaf Tea",
+          "quantity": "500 g",
+          "price_paise": 28500,
+          "mrp_paise": 32000,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Tata+Tea+Premium+Leaf+Tea",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.734
+        },
+        {
+          "platform": "instamart",
+          "title": "Tata Tea Premium",
+          "quantity": "500 g",
+          "price_paise": 28900,
+          "mrp_paise": 32000,
+          "in_stock": true,
+          "eta_minutes": 12,
+          "source_url": "https://www.swiggy.com/instamart/search?query=Tata+Tea+Premium",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.959
+        }
+      ]
+    },
+    {
+      "slug": "coca-cola-750ml",
+      "name": "Coca-Cola Soft Drink",
+      "brand": "Coca-Cola",
+      "quantity": "750 ml",
+      "category": "Beverages",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Coca-Cola Soft Drink (Bottle)",
+          "quantity": "750 ml",
+          "price_paise": 4000,
+          "mrp_paise": 4000,
+          "in_stock": false,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Coca-Cola+Soft+Drink+%28Bottle%29",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.911
+        },
+        {
+          "platform": "instamart",
+          "title": "Coca Cola",
+          "quantity": "750 ml",
+          "price_paise": 3900,
+          "mrp_paise": 4000,
+          "in_stock": true,
+          "eta_minutes": 12,
+          "source_url": "https://www.swiggy.com/instamart/search?query=Coca+Cola",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.838
+        },
+        {
+          "platform": "zepto",
+          "title": "Coca-Cola Original Taste",
+          "quantity": "750 ml",
+          "price_paise": 3800,
+          "mrp_paise": 4000,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Coca-Cola+Original+Taste",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.622
+        }
+      ]
+    },
+    {
+      "slug": "lays-classic-salted-52g",
+      "name": "Lay's Classic Salted Chips",
+      "brand": "Lay's",
+      "quantity": "52 g",
+      "category": "Snacks & Instant Food",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Lay's Classic Salted Potato Chips",
+          "quantity": "52 g",
+          "price_paise": 2000,
+          "mrp_paise": 2000,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Lay%27s+Classic+Salted+Potato+Chips",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.802
+        },
+        {
+          "platform": "zepto",
+          "title": "Lays Classic Salted Chips",
+          "quantity": "52 g",
+          "price_paise": 2000,
+          "mrp_paise": 2000,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Lays+Classic+Salted+Chips",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.973
+        }
+      ]
+    },
+    {
+      "slug": "surf-excel-easy-wash-1kg",
+      "name": "Surf Excel Easy Wash Detergent Powder",
+      "brand": "Surf Excel",
+      "quantity": "1 kg",
+      "category": "Household",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Surf Excel Easy Wash Detergent Powder",
+          "quantity": "1 kg",
+          "price_paise": 13000,
+          "mrp_paise": 14000,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Surf+Excel+Easy+Wash+Detergent+Powder",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.961
+        },
+        {
+          "platform": "zepto",
+          "title": "Surf Excel Easy Wash Detergent Powder",
+          "quantity": "1 kg",
+          "price_paise": 12800,
+          "mrp_paise": 14000,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Surf+Excel+Easy+Wash+Detergent+Powder",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.961
+        }
+      ]
+    },
+    {
+      "slug": "colgate-strong-teeth-200g",
+      "name": "Colgate Strong Teeth Toothpaste",
+      "brand": "Colgate",
+      "quantity": "200 g",
+      "category": "Personal Care",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Colgate Strong Teeth Anticavity Toothpaste",
+          "quantity": "200 g",
+          "price_paise": 11200,
+          "mrp_paise": 13600,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Colgate+Strong+Teeth+Anticavity+Toothpaste",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.79
+        },
+        {
+          "platform": "instamart",
+          "title": "Colgate Strong Teeth Toothpaste",
+          "quantity": "200 g",
+          "price_paise": 10900,
+          "mrp_paise": 13600,
+          "in_stock": true,
+          "eta_minutes": 12,
+          "source_url": "https://www.swiggy.com/instamart/search?query=Colgate+Strong+Teeth+Toothpaste",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.966
+        }
+      ]
+    },
+    {
+      "slug": "dettol-handwash-200ml",
+      "name": "Dettol Original Liquid Handwash",
+      "brand": "Dettol",
+      "quantity": "200 ml",
+      "category": "Personal Care",
+      "prices": [
+        {
+          "platform": "instamart",
+          "title": "Dettol Original Liquid Hand Wash",
+          "quantity": "200 ml",
+          "price_paise": 9500,
+          "mrp_paise": 10900,
+          "in_stock": true,
+          "eta_minutes": 12,
+          "source_url": "https://www.swiggy.com/instamart/search?query=Dettol+Original+Liquid+Hand+Wash",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.97
+        },
+        {
+          "platform": "zepto",
+          "title": "Dettol Original Germ Protection Handwash",
+          "quantity": "200 ml",
+          "price_paise": 9900,
+          "mrp_paise": 10900,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Dettol+Original+Germ+Protection+Handwash",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.55
+        }
+      ]
+    },
+    {
+      "slug": "onion-1kg",
+      "name": "Onion (Fresh)",
+      "brand": "Fresh",
+      "quantity": "1 kg",
+      "category": "Fruits & Vegetables",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Onion",
+          "quantity": "1 kg",
+          "price_paise": 3800,
+          "mrp_paise": 5000,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Onion",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.836
+        },
+        {
+          "platform": "instamart",
+          "title": "Onion",
+          "quantity": "1 kg",
+          "price_paise": 3600,
+          "mrp_paise": 4800,
+          "in_stock": true,
+          "eta_minutes": 12,
+          "source_url": "https://www.swiggy.com/instamart/search?query=Onion",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.836
+        },
+        {
+          "platform": "zepto",
+          "title": "Onion (Pyaz)",
+          "quantity": "1 kg",
+          "price_paise": 3500,
+          "mrp_paise": 5200,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Onion+%28Pyaz%29",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.829
+        }
+      ]
+    },
+    {
+      "slug": "banana-robusta-6pc",
+      "name": "Banana Robusta",
+      "brand": "Fresh",
+      "quantity": "6 pcs",
+      "category": "Fruits & Vegetables",
+      "prices": [
+        {
+          "platform": "blinkit",
+          "title": "Banana Robusta",
+          "quantity": "6 pcs",
+          "price_paise": 4500,
+          "mrp_paise": 5600,
+          "in_stock": true,
+          "eta_minutes": 9,
+          "source_url": "https://blinkit.com/s/?q=Banana+Robusta",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.947
+        },
+        {
+          "platform": "zepto",
+          "title": "Banana Robusta",
+          "quantity": "6 pieces",
+          "price_paise": 4900,
+          "mrp_paise": 6000,
+          "in_stock": true,
+          "eta_minutes": 7,
+          "source_url": "https://www.zeptonow.com/search?query=Banana+Robusta",
+          "scraped_at": "2026-12-08T17:48:39+00:00",
+          "match_score": 0.947
+        }
+      ]
+    }
+  ],
+  "unmatched": [
+    {
+      "platform": "blinkit",
+      "title": "Britannia 100% Whole Wheat Bread",
+      "quantity": "400 g",
+      "best_score": 0.364
+    },
+    {
+      "platform": "blinkit",
+      "title": "Lay's India's Magic Masala Potato Chips",
+      "quantity": "52 g",
+      "best_score": 0.354
+    },
+    {
+      "platform": "zepto",
+      "title": "Colgate Strong Teeth Toothpaste",
+      "quantity": "100 g",
+      "best_score": 0.0
+    },
+    {
+      "platform": "instamart",
+      "title": "Kissan Mixed Fruit Jam",
+      "quantity": "200 g",
+      "best_score": 0.0
+    }
+  ],
+  "sources": [
+    {
+      "platform": "blinkit",
+      "mode": "fixture",
+      "status": "ok",
+      "listings": 17,
+      "rejected": 0,
+      "pages": 2,
+      "duration_ms": 1,
+      "errors": []
+    },
+    {
+      "platform": "zepto",
+      "mode": "fixture",
+      "status": "ok",
+      "listings": 15,
+      "rejected": 1,
+      "pages": 1,
+      "duration_ms": 0,
+      "errors": [
+        "rejected zp-009: price 279 vs mrp 32000"
+      ]
+    },
+    {
+      "platform": "instamart",
+      "mode": "fixture",
+      "status": "ok",
+      "listings": 11,
+      "rejected": 0,
+      "pages": 1,
+      "duration_ms": 10,
+      "errors": []
+    }
+  ]
+}

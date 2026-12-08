@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Shudh Chakki Atta">
+  <rect width="240" height="240" rx="24" fill="#fff1e6"/>
+  <ellipse cx="120" cy="204" rx="70" ry="8" fill="#0000000f"/>
+  <path d="M60 70 h120 l-8 116 q-1 10 -11 10 h-82 q-10 0 -11 -10z" fill="#c2410c"/><path d="M95 70 q0 -36 25 -36 q25 0 25 36" stroke="#c2410c" stroke-width="8" fill="none"/>
+  <rect x="70" y="92" width="100" height="78" rx="10" fill="#fffffff0"/>
+         <text x="120" y="112" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1" fill="#c2410c">AASHIRVAAD</text>
+         <text x="120" y="130" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2937">Shudh Chakki</text><text x="120" y="145" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2937">Atta</text>
+         <text x="120" y="166" text-anchor="middle" font-size="11" fill="#6b7280">5 kg</text>
+</svg>

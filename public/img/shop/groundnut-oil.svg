@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Cold Pressed Groundnut Oil">
+  <rect width="240" height="240" rx="24" fill="#fff8db"/>
+  <ellipse cx="120" cy="204" rx="70" ry="8" fill="#0000000f"/>
+  <rect x="105" y="22" width="30" height="22" rx="4" fill="#0003"/><path d="M98 44 h44 q8 14 18 24 v112 q0 14 -14 14 h-52 q-14 0 -14 -14 v-112 q10 -10 18 -24z" fill="#ca8a04"/>
+  <rect x="70" y="92" width="100" height="78" rx="10" fill="#fffffff0"/>
+         <text x="120" y="112" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1" fill="#ca8a04">FRESHMART</text>
+         <text x="120" y="130" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2937">Cold Pressed</text><text x="120" y="145" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2937">Groundnut Oil</text>
+         <text x="120" y="166" text-anchor="middle" font-size="11" fill="#6b7280">1 L</text>
+</svg>
