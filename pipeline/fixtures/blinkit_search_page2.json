@@ -1,0 +1,18 @@
+{
+  "_comment": "Page 2 of the fixture search response, used to exercise pagination. Demo data, not live prices.",
+  "is_success": true,
+  "response": {
+    "snippets": [
+      { "data": { "product_id": 10009, "name": { "text": "Parle-G Gold Glucose Biscuits" }, "variant": { "text": "250 g" }, "normal_price": { "text": "₹30" }, "mrp": { "text": "₹30" }, "inventory": 22, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10010, "name": { "text": "Tata Tea Premium Leaf Tea" }, "variant": { "text": "500 g" }, "normal_price": { "text": "₹285" }, "mrp": { "text": "₹320" }, "inventory": 14, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10011, "name": { "text": "Coca-Cola Soft Drink (Bottle)" }, "variant": { "text": "750 ml" }, "normal_price": { "text": "₹40" }, "mrp": { "text": "₹40" }, "inventory": 0, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10012, "name": { "text": "Lay's India's Magic Masala Potato Chips" }, "variant": { "text": "52 g" }, "normal_price": { "text": "₹20" }, "mrp": { "text": "₹20" }, "inventory": 35, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10013, "name": { "text": "Lay's Classic Salted Potato Chips" }, "variant": { "text": "52 g" }, "normal_price": { "text": "₹20" }, "mrp": { "text": "₹20" }, "inventory": 35, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10014, "name": { "text": "Surf Excel Easy Wash Detergent Powder" }, "variant": { "text": "1 kg" }, "normal_price": { "text": "₹130" }, "mrp": { "text": "₹140" }, "inventory": 16, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10015, "name": { "text": "Colgate Strong Teeth Anticavity Toothpaste" }, "variant": { "text": "200 g" }, "normal_price": { "text": "₹112" }, "mrp": { "text": "₹136" }, "inventory": 20, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10016, "name": { "text": "Onion" }, "variant": { "text": "1 kg" }, "normal_price": { "text": "₹38" }, "mrp": { "text": "₹50" }, "inventory": 50, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10017, "name": { "text": "Banana Robusta" }, "variant": { "text": "6 pcs" }, "normal_price": { "text": "₹45" }, "mrp": { "text": "₹56" }, "inventory": 15, "eta": { "text": "9 mins" } } }
+    ]
+  },
+  "pagination": { "page": 2, "next_page": null }
+}

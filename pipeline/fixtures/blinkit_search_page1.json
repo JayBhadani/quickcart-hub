@@ -1,0 +1,17 @@
+{
+  "_comment": "Recorded-style fixture shaped like a quick-commerce search API response. Demo data, not live prices.",
+  "is_success": true,
+  "response": {
+    "snippets": [
+      { "data": { "product_id": 10001, "name": { "text": "Amul Taaza Toned Fresh Milk" }, "variant": { "text": "500 ml" }, "normal_price": { "text": "₹34" }, "mrp": { "text": "₹34" }, "inventory": 25, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10002, "name": { "text": "Tata Salt Vacuum Evaporated Iodised Salt" }, "variant": { "text": "1 kg" }, "normal_price": { "text": "₹28" }, "mrp": { "text": "₹30" }, "inventory": 40, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10003, "name": { "text": "Aashirvaad Shudh Chakki Whole Wheat Atta" }, "variant": { "text": "5 kg" }, "normal_price": { "text": "₹265" }, "mrp": { "text": "₹310" }, "inventory": 12, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10004, "name": { "text": "Fortune Sunlite Refined Sunflower Oil (Pouch)" }, "variant": { "text": "1 l" }, "normal_price": { "text": "₹145" }, "mrp": { "text": "₹175" }, "inventory": 18, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10005, "name": { "text": "Maggi 2-Minute Instant Masala Noodles" }, "variant": { "text": "70 g" }, "normal_price": { "text": "₹14" }, "mrp": { "text": "₹15" }, "inventory": 60, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10006, "name": { "text": "Amul Pasteurised Butter" }, "variant": { "text": "100 g" }, "normal_price": { "text": "₹58" }, "mrp": { "text": "₹60" }, "inventory": 30, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10007, "name": { "text": "Britannia 100% Whole Wheat Bread" }, "variant": { "text": "400 g" }, "normal_price": { "text": "₹55" }, "mrp": { "text": "₹55" }, "inventory": 8, "eta": { "text": "9 mins" } } },
+      { "data": { "product_id": 10008, "name": { "text": "Britannia Healthy Slice White Bread" }, "variant": { "text": "400 g" }, "normal_price": { "text": "₹45" }, "mrp": { "text": "₹50" }, "inventory": 10, "eta": { "text": "9 mins" } } }
+    ]
+  },
+  "pagination": { "page": 1, "next_page": 2 }
+}

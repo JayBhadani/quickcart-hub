@@ -1,0 +1,33 @@
+{
+  "_comment": "Fixture shaped like a widget-based search API response; prices are in paise. Demo data, not live prices.",
+  "layout": [
+    { "widgetName": "SEARCH_HEADER", "data": { "title": "Results" } },
+    {
+      "widgetName": "PRODUCT_GRID",
+      "data": {
+        "resolver": {
+          "data": {
+            "items": [
+              { "productResponse": { "id": "zp-001", "product": { "name": "Amul Taaza Homogenised Toned Milk" }, "productVariant": { "formattedPacksize": "500 ml" }, "sellingPrice": 3200, "mrp": 3400, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-002", "product": { "name": "Tata Salt Iodized" }, "productVariant": { "formattedPacksize": "1 kg" }, "sellingPrice": 2600, "mrp": 3000, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-003", "product": { "name": "Aashirvaad Atta - Shudh Chakki" }, "productVariant": { "formattedPacksize": "5 kg" }, "sellingPrice": 25900, "mrp": 31000, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-004", "product": { "name": "Fortune Sunlite Sunflower Refined Oil" }, "productVariant": { "formattedPacksize": "1 Litre" }, "sellingPrice": 14900, "mrp": 17500, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-005", "product": { "name": "Maggi Masala Instant Noodles" }, "productVariant": { "formattedPacksize": "70 g" }, "sellingPrice": 1500, "mrp": 1500, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-006", "product": { "name": "Amul Butter - Pasteurised" }, "productVariant": { "formattedPacksize": "100 g" }, "sellingPrice": 5600, "mrp": 6000, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-007", "product": { "name": "Britannia Healthy Slice Bread" }, "productVariant": { "formattedPacksize": "400 g" }, "sellingPrice": 4700, "mrp": 5000, "outOfStock": true, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-008", "product": { "name": "Parle G Gold Biscuits" }, "productVariant": { "formattedPacksize": "250 g" }, "sellingPrice": 2900, "mrp": 3000, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-009", "product": { "name": "Tata Tea Premium | Desh Ki Chai" }, "productVariant": { "formattedPacksize": "500 g" }, "sellingPrice": 279, "mrp": 32000, "outOfStock": false, "etaInMinutes": 7, "_note": "sellingPrice looks like rupees, not paise: the parser must reject it" } },
+              { "productResponse": { "id": "zp-010", "product": { "name": "Coca-Cola Original Taste" }, "productVariant": { "formattedPacksize": "750 ml" }, "sellingPrice": 3800, "mrp": 4000, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-011", "product": { "name": "Lays Classic Salted Chips" }, "productVariant": { "formattedPacksize": "52 g" }, "sellingPrice": 2000, "mrp": 2000, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-012", "product": { "name": "Surf Excel Easy Wash Detergent Powder" }, "productVariant": { "formattedPacksize": "1 kg" }, "sellingPrice": 12800, "mrp": 14000, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-013", "product": { "name": "Dettol Original Germ Protection Handwash" }, "productVariant": { "formattedPacksize": "200 ml" }, "sellingPrice": 9900, "mrp": 10900, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-014", "product": { "name": "Onion (Pyaz)" }, "productVariant": { "formattedPacksize": "1 kg" }, "sellingPrice": 3500, "mrp": 5200, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-015", "product": { "name": "Banana Robusta" }, "productVariant": { "formattedPacksize": "6 pieces" }, "sellingPrice": 4900, "mrp": 6000, "outOfStock": false, "etaInMinutes": 7 } },
+              { "productResponse": { "id": "zp-016", "product": { "name": "Colgate Strong Teeth Toothpaste" }, "productVariant": { "formattedPacksize": "100 g" }, "sellingPrice": 6000, "mrp": 6800, "outOfStock": false, "etaInMinutes": 7, "_note": "different pack size: must NOT match the 200 g catalog item" } }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

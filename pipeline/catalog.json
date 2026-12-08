@@ -1,0 +1,21 @@
+{
+  "_comment": "Canonical product catalog. Every platform listing is matched to one of these items by brand + pack size + name similarity.",
+  "products": [
+    { "slug": "amul-taaza-toned-milk-500ml", "name": "Amul Taaza Toned Milk", "brand": "Amul", "quantity": "500 ml", "category": "Dairy & Bread" },
+    { "slug": "tata-salt-1kg", "name": "Tata Salt Iodised", "brand": "Tata", "quantity": "1 kg", "category": "Staples" },
+    { "slug": "aashirvaad-atta-5kg", "name": "Aashirvaad Shudh Chakki Atta", "brand": "Aashirvaad", "quantity": "5 kg", "category": "Staples" },
+    { "slug": "fortune-sunflower-oil-1l", "name": "Fortune Sunlite Refined Sunflower Oil", "brand": "Fortune", "quantity": "1 l", "category": "Staples" },
+    { "slug": "maggi-masala-noodles-70g", "name": "Maggi 2-Minute Masala Noodles", "brand": "Maggi", "quantity": "70 g", "category": "Snacks & Instant Food" },
+    { "slug": "amul-butter-100g", "name": "Amul Pasteurised Butter", "brand": "Amul", "quantity": "100 g", "category": "Dairy & Bread" },
+    { "slug": "britannia-white-bread-400g", "name": "Britannia Healthy Slice White Bread", "brand": "Britannia", "quantity": "400 g", "category": "Dairy & Bread" },
+    { "slug": "parle-g-biscuits-250g", "name": "Parle-G Gold Biscuits", "brand": "Parle", "quantity": "250 g", "category": "Snacks & Instant Food" },
+    { "slug": "tata-tea-premium-500g", "name": "Tata Tea Premium", "brand": "Tata", "quantity": "500 g", "category": "Beverages" },
+    { "slug": "coca-cola-750ml", "name": "Coca-Cola Soft Drink", "brand": "Coca-Cola", "quantity": "750 ml", "category": "Beverages" },
+    { "slug": "lays-classic-salted-52g", "name": "Lay's Classic Salted Chips", "brand": "Lay's", "quantity": "52 g", "category": "Snacks & Instant Food" },
+    { "slug": "surf-excel-easy-wash-1kg", "name": "Surf Excel Easy Wash Detergent Powder", "brand": "Surf Excel", "quantity": "1 kg", "category": "Household" },
+    { "slug": "colgate-strong-teeth-200g", "name": "Colgate Strong Teeth Toothpaste", "brand": "Colgate", "quantity": "200 g", "category": "Personal Care" },
+    { "slug": "dettol-handwash-200ml", "name": "Dettol Original Liquid Handwash", "brand": "Dettol", "quantity": "200 ml", "category": "Personal Care" },
+    { "slug": "onion-1kg", "name": "Onion (Fresh)", "brand": "Fresh", "quantity": "1 kg", "category": "Fruits & Vegetables" },
+    { "slug": "banana-robusta-6pc", "name": "Banana Robusta", "brand": "Fresh", "quantity": "6 pcs", "category": "Fruits & Vegetables" }
+  ]
+}
