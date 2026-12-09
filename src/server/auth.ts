@@ -1,4 +1,5 @@
 import "server-only";
+import { createHmac } from "node:crypto";
 import { eq } from "drizzle-orm";
 import { jwtVerify, SignJWT } from "jose";
 import { cookies } from "next/headers";
@@ -17,13 +18,25 @@ export type SessionUser = {
 const COOKIE = "qc_session";
 const MAX_AGE = 60 * 60 * 24 * 7; // 7 days
 
+/**
+ * Key used to sign session cookies.
+ *  1. SESSION_SECRET when it is set (preferred).
+ *  2. Otherwise a key derived from DATABASE_URL, which is already a server-only
+ *     secret (it holds the database password). HMAC keeps the two values apart:
+ *     knowing the session key does not reveal the database URL.
+ *  3. Local dev without either: a fixed dev-only value.
+ * Production with neither one fails closed, because a known key would let
+ * anyone forge a session.
+ */
 function secret(): Uint8Array {
-  const value = process.env.SESSION_SECRET;
-  if (!value && process.env.NODE_ENV === "production") {
-    // Fail closed: a known fallback secret in production would let anyone forge a session.
-    throw new Error("SESSION_SECRET is required in production");
+  const explicit = process.env.SESSION_SECRET;
+  if (explicit) return new TextEncoder().encode(explicit);
+  const dbUrl = process.env.DATABASE_URL;
+  if (dbUrl) return createHmac("sha256", dbUrl).update("quickcart-session-v1").digest();
+  if (process.env.NODE_ENV === "production") {
+    throw new Error("Set SESSION_SECRET (or DATABASE_URL) in production");
   }
-  return new TextEncoder().encode(value ?? "dev-only-secret-change-me-dev-only-secret");
+  return new TextEncoder().encode("dev-only-secret-change-me-dev-only-secret");
 }
 
 /** Session = signed JWT (HS256) in an httpOnly cookie. Holds only the user id and role. */

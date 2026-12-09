@@ -242,13 +242,13 @@ data/prices.json    pipeline output
 
 **GitHub.** CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs type-check, lint, tests and a production build for the web app, and the Python tests for the pipeline.
 
-**Environment variables.** Only two: `DATABASE_URL` and `SESSION_SECRET` (see `.env.example`). `.env*` files are git-ignored. No secrets are in the repository; the demo password is test data for seeded accounts only.
+**Environment variables.** Only two: `DATABASE_URL` and `SESSION_SECRET` (see `.env.example`). `SESSION_SECRET` signs the session cookie; if it is not set, the key is derived from `DATABASE_URL` with HMAC-SHA256, so a hosted deploy works with the database variable alone. `.env*` files are git-ignored. No secrets are in the repository; the demo password is test data for seeded accounts only.
 
 **Deployment (Vercel + managed Postgres).**
 
 1. Create a Postgres database (Supabase or Neon) and copy its connection string.
 2. Import the repository in Vercel.
-3. Set `DATABASE_URL` and `SESSION_SECRET` in the Vercel project settings.
+3. Set `DATABASE_URL` in the Vercel project settings (the Neon integration adds it for you). `SESSION_SECRET` is optional, see above.
 4. Deploy. Migrations and seed data run automatically on first request.
 
 A hosted deployment needs `DATABASE_URL`: serverless instances do not share a local disk, so PGlite is for local development only.
