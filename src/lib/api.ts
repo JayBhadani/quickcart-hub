@@ -29,5 +29,8 @@ export async function api<T>(path: string, options: { method?: string; body?: un
 
 export function fieldErrors(err: unknown): Record<string, string> {
   if (!(err instanceof ApiClientError)) return {};
-  return Object.fromEntries(err.fields.map((f) => [f.field, f.message]));
+  // A field can fail several rules; show the first one (for an empty password that is the length rule).
+  const out: Record<string, string> = {};
+  for (const f of err.fields) if (!(f.field in out)) out[f.field] = f.message;
+  return out;
 }

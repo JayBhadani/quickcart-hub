@@ -135,7 +135,7 @@ export function AdminDashboard(props: {
 
       {tab === "vendors" && (
         <div className="card overflow-x-auto">
-          <table className="table">
+          <table className="table min-w-[640px]">
             <thead>
               <tr>
                 <th>Store</th>
@@ -195,7 +195,7 @@ export function AdminDashboard(props: {
 
       {tab === "products" && (
         <div className="card overflow-x-auto">
-          <table className="table">
+          <table className="table min-w-[640px]">
             <thead>
               <tr>
                 <th>Product</th>
@@ -262,7 +262,7 @@ export function AdminDashboard(props: {
             </button>
           </form>
           <div className="card overflow-x-auto">
-            <table className="table">
+            <table className="table min-w-[640px]">
               <thead>
                 <tr>
                   <th>Name</th>
@@ -377,7 +377,7 @@ export function AdminDashboard(props: {
             A vendor is paid only for delivered sub-orders. Payout = subtotal − marketplace commission.
           </p>
           <div className="card overflow-x-auto">
-            <table className="table">
+            <table className="table min-w-[640px]">
               <thead>
                 <tr>
                   <th>Vendor</th>

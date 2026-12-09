@@ -59,30 +59,32 @@ export default function PipelinePage() {
           {dateTime(info.generatedAt)} · mode <b>{info.mode}</b>
           {info.demoData && " (demo fixtures)"}
         </p>
-        <table className="table mt-4">
-          <thead>
-            <tr>
-              <th>Source</th>
-              <th>Status</th>
-              <th>Pages</th>
-              <th>Listings</th>
-              <th>Rejected</th>
-              <th>Notes</th>
-            </tr>
-          </thead>
-          <tbody>
-            {info.sources.map((s) => (
-              <tr key={s.platform}>
-                <td className="font-medium capitalize">{s.platform}</td>
-                <td>{s.status}</td>
-                <td>{s.pages}</td>
-                <td>{s.listings}</td>
-                <td>{s.rejected}</td>
-                <td className="text-xs text-slate-500">{s.errors.join("; ") || "–"}</td>
+        <div className="mt-4 overflow-x-auto">
+          <table className="table">
+            <thead>
+              <tr>
+                <th>Source</th>
+                <th>Status</th>
+                <th>Pages</th>
+                <th>Listings</th>
+                <th>Rejected</th>
+                <th>Notes</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {info.sources.map((s) => (
+                <tr key={s.platform}>
+                  <td className="font-medium capitalize">{s.platform}</td>
+                  <td>{s.status}</td>
+                  <td>{s.pages}</td>
+                  <td>{s.listings}</td>
+                  <td>{s.rejected}</td>
+                  <td className="text-xs text-slate-500">{s.errors.join("; ") || "–"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <div className="card p-5">
@@ -90,26 +92,28 @@ export default function PipelinePage() {
         <p className="mt-1 text-sm text-slate-600">
           Kept out on purpose: a different flavour, a different pack size, or an item we do not track.
         </p>
-        <table className="table mt-4">
-          <thead>
-            <tr>
-              <th>Platform</th>
-              <th>Listing</th>
-              <th>Pack</th>
-              <th>Best score</th>
-            </tr>
-          </thead>
-          <tbody>
-            {info.unmatched.map((u, i) => (
-              <tr key={i}>
-                <td className="capitalize">{u.platform}</td>
-                <td>{u.title}</td>
-                <td>{u.quantity}</td>
-                <td>{u.best_score}</td>
+        <div className="mt-4 overflow-x-auto">
+          <table className="table">
+            <thead>
+              <tr>
+                <th>Platform</th>
+                <th>Listing</th>
+                <th>Pack</th>
+                <th>Best score</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {info.unmatched.map((u, i) => (
+                <tr key={i}>
+                  <td className="capitalize">{u.platform}</td>
+                  <td>{u.title}</td>
+                  <td>{u.quantity}</td>
+                  <td>{u.best_score}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
   );

@@ -253,81 +253,80 @@ export function CompareClient() {
         {!loading && !error && !allProducts.length && (
           <p className="card p-8 text-center text-slate-500">No products match these filters.</p>
         )}
+        {/* Each card is a grid: on phones the image and title share the first row and the price table spans the full card width. */}
         <div className="grid gap-4 xl:grid-cols-2">
           {allProducts.map((p) => (
-            <article key={p.slug} className="card flex gap-4 p-4">
-              {/* eslint-disable-next-line @next/next/no-img-element -- local SVGs */}
-              <img src={p.imageUrl ?? ""} alt={p.name} className="h-24 w-24 shrink-0 rounded-xl border border-slate-100 object-cover" />
-              <div className="min-w-0 flex-1">
-                <div className="flex items-start justify-between gap-2">
-                  <div>
-                    <h3 className="font-semibold leading-tight">
-                      {p.brand !== "Fresh" && `${p.brand} `}
-                      {p.name.replace(new RegExp(`^${p.brand}\\s*`, "i"), "")}
-                    </h3>
-                    <p className="text-xs text-slate-500">
-                      {p.quantity} · {p.category}
-                    </p>
-                  </div>
-                  <button
-                    className="btn-secondary shrink-0 px-2.5 py-1 text-xs"
-                    onClick={() => setBasket((b) => ({ ...b, [p.slug]: (b[p.slug] ?? 0) + 1 }))}
-                  >
-                    + Basket
-                  </button>
+            <article key={p.slug} className="card grid grid-cols-[auto_minmax(0,1fr)] content-start gap-x-3 p-4 sm:gap-x-4">
+              {/* eslint-disable-next-line @next/next/no-img-element -- small local images */}
+              <img src={p.imageUrl ?? ""} alt={p.name} className="h-16 w-16 rounded-xl border border-slate-100 object-cover sm:row-span-3 sm:h-24 sm:w-24" />
+              <div className="flex min-w-0 items-start justify-between gap-2">
+                <div>
+                  <h3 className="font-semibold leading-tight">
+                    {p.brand !== "Fresh" && `${p.brand} `}
+                    {p.name.replace(new RegExp(`^${p.brand}\\s*`, "i"), "")}
+                  </h3>
+                  <p className="text-xs text-slate-500">
+                    {p.quantity} · {p.category}
+                  </p>
                 </div>
-                <table className="mt-3 w-full text-sm">
-                  <tbody>
-                    {p.prices.map((price) => (
-                      <tr
-                        key={price.platform.slug}
-                        className={price.isLowest ? "bg-brand-50 font-semibold" : price.inStock ? "" : "text-slate-400"}
-                      >
-                        <td className="rounded-l-lg py-1 pl-2 whitespace-nowrap">
-                          <a
-                            href={price.sourceUrl ?? "#"}
-                            target="_blank"
-                            rel="noreferrer"
-                            title={`Listed as: ${price.title}`}
-                            className="inline-flex items-center gap-1.5 hover:underline"
-                          >
-                            <span className="h-2.5 w-2.5 rounded-full" style={{ background: price.platform.color }} />
-                            {price.platform.name}
-                          </a>
-                        </td>
-                        <td className="py-1 text-right">
-                          {rupees(price.pricePaise)}
-                          {price.mrpPaise && price.mrpPaise > price.pricePaise && (
-                            <span className="ml-1 text-xs font-normal text-slate-400 line-through">{rupees(price.mrpPaise)}</span>
-                          )}
-                        </td>
-                        <td className="w-16 py-1 text-right text-xs">
-                          {price.discountPct > 0 && <span className="text-emerald-700">{price.discountPct}% off</span>}
-                        </td>
-                        <td className="w-24 rounded-r-lg py-1 pr-2 text-right text-xs">
-                          {price.inStock ? (
-                            <span className="text-slate-600">{price.etaMinutes ? `${price.etaMinutes} min` : "in stock"}</span>
-                          ) : (
-                            <span className="text-red-600">Out of stock</span>
-                          )}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-                <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
-                  <span>
-                    {p.lowest ? (
-                      <>
-                        Lowest: <b className="text-brand-700">{rupees(p.lowest.pricePaise)}</b>
-                        {p.savingsPaise > 0 && <> · save up to {rupees(p.savingsPaise)}</>}
-                      </>
-                    ) : (
-                      "Not available anywhere right now"
-                    )}
-                  </span>
-                  <span>Updated {timeAgo(p.lastUpdated)}</span>
-                </div>
+                <button
+                  className="btn-secondary shrink-0 px-2.5 py-1 text-xs"
+                  onClick={() => setBasket((b) => ({ ...b, [p.slug]: (b[p.slug] ?? 0) + 1 }))}
+                >
+                  + Basket
+                </button>
+              </div>
+              <table className="col-span-2 mt-3 w-full text-sm sm:col-span-1 sm:col-start-2">
+                <tbody>
+                  {p.prices.map((price) => (
+                    <tr
+                      key={price.platform.slug}
+                      className={price.isLowest ? "bg-brand-50 font-semibold" : price.inStock ? "" : "text-slate-400"}
+                    >
+                      <td className="rounded-l-lg py-1 pl-2 whitespace-nowrap">
+                        <a
+                          href={price.sourceUrl ?? "#"}
+                          target="_blank"
+                          rel="noreferrer"
+                          title={`Listed as: ${price.title}`}
+                          className="inline-flex items-center gap-1.5 hover:underline"
+                        >
+                          <span className="h-2.5 w-2.5 rounded-full" style={{ background: price.platform.color }} />
+                          {price.platform.name}
+                        </a>
+                      </td>
+                      <td className="py-1 text-right whitespace-nowrap">
+                        {rupees(price.pricePaise)}
+                        {price.mrpPaise && price.mrpPaise > price.pricePaise && (
+                          <span className="ml-1 hidden text-xs font-normal text-slate-400 line-through min-[420px]:inline">{rupees(price.mrpPaise)}</span>
+                        )}
+                      </td>
+                      <td className="py-1 pl-2 text-right text-xs whitespace-nowrap sm:w-16">
+                        {price.discountPct > 0 && <span className="text-emerald-700">{price.discountPct}% off</span>}
+                      </td>
+                      <td className="rounded-r-lg py-1 pr-2 pl-2 text-right text-xs whitespace-nowrap sm:w-24">
+                        {price.inStock ? (
+                          <span className="text-slate-600">{price.etaMinutes ? `${price.etaMinutes} min` : "in stock"}</span>
+                        ) : (
+                          <span className="text-red-600">Out of stock</span>
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <div className="col-span-2 mt-2 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 sm:col-span-1 sm:col-start-2">
+                <span>
+                  {p.lowest ? (
+                    <>
+                      Lowest: <b className="text-brand-700">{rupees(p.lowest.pricePaise)}</b>
+                      {p.savingsPaise > 0 && <> · save up to {rupees(p.savingsPaise)}</>}
+                    </>
+                  ) : (
+                    "Not available anywhere right now"
+                  )}
+                </span>
+                <span>Updated {timeAgo(p.lastUpdated)}</span>
               </div>
             </article>
           ))}

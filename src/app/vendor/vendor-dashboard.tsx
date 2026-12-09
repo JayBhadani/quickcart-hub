@@ -203,7 +203,7 @@ export function VendorDashboard({ products, categories, orders }: { products: Pr
           )}
 
           <div className="card overflow-x-auto">
-            <table className="table">
+            <table className="table min-w-[640px]">
               <thead>
                 <tr>
                   <th>Product</th>
@@ -220,7 +220,7 @@ export function VendorDashboard({ products, categories, orders }: { products: Pr
                     <td>
                       <div className="flex items-center gap-3">
                         {/* eslint-disable-next-line @next/next/no-img-element -- local SVGs or vendor URLs */}
-                        <img src={p.imageUrl || "/img/shop/placeholder.svg"} alt="" className="h-10 w-10 rounded-lg bg-slate-50" />
+                        <img src={p.imageUrl || "/img/shop/placeholder.svg"} alt="" className="h-10 w-10 shrink-0 rounded-lg bg-slate-50 object-cover" />
                         <span className="font-medium">{p.name}</span>
                       </div>
                     </td>
