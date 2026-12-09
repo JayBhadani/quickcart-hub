@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Strong Teeth Toothpaste">
-  <rect width="240" height="240" rx="24" fill="#ffeaea"/>
-  <ellipse cx="120" cy="204" rx="70" ry="8" fill="#0000000f"/>
-  <path d="M50 110 l140 -40 v60 l-140 40z" fill="#dc2626"/><rect x="186" y="84" width="16" height="32" rx="4" fill="#0004"/>
-  <rect x="70" y="92" width="100" height="78" rx="10" fill="#fffffff0"/>
-         <text x="120" y="112" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1" fill="#dc2626">COLGATE</text>
-         <text x="120" y="130" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2937">Strong Teeth</text><text x="120" y="145" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2937">Toothpaste</text>
-         <text x="120" y="166" text-anchor="middle" font-size="11" fill="#6b7280">200 g</text>
-</svg>

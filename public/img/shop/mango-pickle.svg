@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Kesar Mango Pickle">
-  <rect width="240" height="240" rx="24" fill="#fff0e5"/>
-  <ellipse cx="120" cy="204" rx="70" ry="8" fill="#0000000f"/>
-  <rect x="80" y="36" width="80" height="22" rx="6" fill="#0004"/><rect x="70" y="56" width="100" height="134" rx="18" fill="#ea580c"/>
-  <rect x="70" y="92" width="100" height="78" rx="10" fill="#fffffff0"/>
-         <text x="120" y="112" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1" fill="#ea580c">FRESHMART</text>
-         <text x="120" y="130" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2937">Kesar Mango</text><text x="120" y="145" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2937">Pickle</text>
-         <text x="120" y="166" text-anchor="middle" font-size="11" fill="#6b7280">500 g</text>
-</svg>

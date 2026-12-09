@@ -265,6 +265,6 @@ A hosted deployment needs `DATABASE_URL`: serverless instances do not share a lo
 
 - Prices are demo fixtures, not live data (explained above).
 - Payments are mocked; there is no real gateway.
-- Product images are generated illustrations, not brand packshots.
+- Product photos are freely licensed images from Open Food Facts and Wikimedia Commons (see [PHOTO-CREDITS.md](PHOTO-CREDITS.md)). They were not taken from Blinkit, Zepto or Instamart. A few are a close match rather than the exact pack (for example the bread and the cola bottle size).
 - No email verification, password reset or rate limiting on login yet.
 - The cart is stored per browser, not per account.

@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Onion (Fresh)">
-  <rect width="240" height="240" rx="24" fill="#fbecef"/>
-  <ellipse cx="120" cy="204" rx="70" ry="8" fill="#0000000f"/>
-  <ellipse cx="120" cy="120" rx="62" ry="58" fill="#b4536b"/><path d="M120 64 q8 -22 26 -24" stroke="#3f7a2a" stroke-width="7" fill="none" stroke-linecap="round"/>
-  <rect x="58" y="196" width="124" height="28" rx="14" fill="#fff"/><text x="120" y="215" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">1 kg</text>
-</svg>

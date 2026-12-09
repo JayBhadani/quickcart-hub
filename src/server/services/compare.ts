@@ -30,7 +30,7 @@ export async function importPrices(db: DB, data: PricesFile = pricesFile) {
         brand: product.brand,
         quantity: product.quantity,
         category: product.category,
-        imageUrl: `/img/compare/${product.slug}.svg`,
+        imageUrl: `/img/compare/${product.slug}.webp`,
       };
       const [cp] = await tx
         .insert(s.compareProducts)

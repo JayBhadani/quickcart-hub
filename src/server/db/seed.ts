@@ -98,7 +98,7 @@ export async function seedIfEmpty(db: DB): Promise<void> {
           description: p.description,
           pricePaise: p.price * 100,
           mrpPaise: p.mrp * 100,
-          imageUrl: `/img/shop/${p.image}.svg`,
+          imageUrl: `/img/shop/${p.image}.webp`,
         })
         .returning();
       await db.insert(s.inventory).values({ productId: row.id, quantity: p.stock });

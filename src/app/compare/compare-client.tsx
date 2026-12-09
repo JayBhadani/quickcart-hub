@@ -257,7 +257,7 @@ export function CompareClient() {
           {allProducts.map((p) => (
             <article key={p.slug} className="card flex gap-4 p-4">
               {/* eslint-disable-next-line @next/next/no-img-element -- local SVGs */}
-              <img src={p.imageUrl ?? ""} alt={p.name} className="h-24 w-24 shrink-0 rounded-xl" />
+              <img src={p.imageUrl ?? ""} alt={p.name} className="h-24 w-24 shrink-0 rounded-xl border border-slate-100 object-cover" />
               <div className="min-w-0 flex-1">
                 <div className="flex items-start justify-between gap-2">
                   <div>

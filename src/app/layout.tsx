@@ -23,6 +23,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             QuickCart Hub · demo project by Jay Bhadani ·{" "}
             <a className="underline" href="https://github.com/JayBhadani/quickcart-hub">
               source on GitHub
+            </a>{" "}
+            ·{" "}
+            <a className="underline" href="https://github.com/JayBhadani/quickcart-hub/blob/main/PHOTO-CREDITS.md">
+              photo credits
             </a>
           </footer>
         </CartProvider>

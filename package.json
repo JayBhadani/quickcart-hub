@@ -11,8 +11,7 @@
     "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate",
     "pipeline": "cd pipeline && python -m qc_pipeline.run",
-    "pipeline:test": "cd pipeline && python -m unittest discover -s tests",
-    "images": "node scripts/make-images.mjs"
+    "pipeline:test": "cd pipeline && python -m unittest discover -s tests"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.2",
