@@ -9,6 +9,12 @@ Two products in one codebase, built for the B-Power technical assessment:
 | **Task 3** | PostgreSQL schema, REST API, auth, roles, validation | `src/server`, `src/app/api` |
 | **Task 4** | AI-assisted development, GitHub, CI, env handling, deployment | this README |
 
+**Live demo (Vercel + Neon Postgres):**
+
+- Task 1, price comparison: https://quickcart-hub-tan.vercel.app/compare
+- Task 2, marketplace: https://quickcart-hub-tan.vercel.app/shop
+- Demo logins are listed on the [home page](https://quickcart-hub-tan.vercel.app/) and under [Demo accounts](#demo-accounts).
+
 **Stack:** Next.js 16 (App Router, React 19, TypeScript) · Tailwind CSS 4 · PostgreSQL with Drizzle ORM · Python pipeline (requests, BeautifulSoup, Playwright).
 
 > The prices shown in the deployed demo come from **recorded fixtures**, not live scraping. See [Data collection](#task-1-how-price-data-is-collected) for why, and for how live sources plug in.
