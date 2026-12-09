@@ -254,7 +254,7 @@ export function CompareClient() {
           <p className="card p-8 text-center text-slate-500">No products match these filters.</p>
         )}
         {/* Each card is a grid: on phones the image and title share the first row and the price table spans the full card width. */}
-        <div className="grid gap-4 xl:grid-cols-2">
+        <div className="grid gap-4 xl:grid-cols-2 min-[1700px]:grid-cols-3">
           {allProducts.map((p) => (
             <article key={p.slug} className="card grid grid-cols-[auto_minmax(0,1fr)] content-start gap-x-3 p-4 sm:gap-x-4">
               {/* eslint-disable-next-line @next/next/no-img-element -- small local images */}

@@ -7,7 +7,7 @@ export async function Header() {
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur">
       {/* Phones: logo + account actions on the first row, section links on a second row. */}
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-4 px-4 sm:h-16 sm:flex-nowrap sm:gap-x-6">
+      <div className="flex flex-wrap items-center gap-x-4 px-4 sm:h-16 sm:flex-nowrap sm:gap-x-6 sm:px-6 lg:px-10">
         <Link href="/" className="flex h-14 items-center gap-2 font-bold tracking-tight whitespace-nowrap sm:h-auto">
           <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand-600 text-white">Q</span>
           <span>QuickCart Hub</span>
